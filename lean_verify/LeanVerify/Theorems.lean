@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms waymo_lidar_fusion_reentrancy_blocked
+#print axioms waymo_lidar_fusion_underpaid_rejected
+#print axioms waymo_lidar_fusion_zero_owner_rejected
+#print axioms waymo_lidar_fusion_mint_preserves_cap
+#print axioms waymo_lidar_fusion_mint_conserves_supply_diff
+end LeanVerify
